@@ -1,0 +1,15 @@
+# Unzipped datasets (large)
+sharp_with_flares_sorted.csv
+sharp_with_labels.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
